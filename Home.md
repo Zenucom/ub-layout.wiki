@@ -25,7 +25,7 @@ To make a scrollable table use the thead, tbody, and tfoot sections.
   <tbody><tr><td>DATA</td></tr>
     ... lots more rows
     </tbody>
-  <tfoot><tr><th>FOOTER/TOTAL ETC</th><?tr></tfoot>
+  <tfoot><tr><th>FOOTER/TOTAL ETC</th></tr></tfoot>
   </table>`
 
 Note that unlike the standard ub_layout.js does not require tfoot before tbody.
