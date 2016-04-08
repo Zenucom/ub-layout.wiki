@@ -1,7 +1,7 @@
 # ub_layout.js - viewport layout manager
 
 ## USAGE
-<script src="http://www.zenucom.com/ub_layout.js"></script>
+<pre><script src="http://www.zenucom.com/ub_layout.js"></script></pre>
 
 ## HTML
 Box model html elements can be laid out to occupy a percentage of the viewport from their top left corner to towards the bottom right of the viewport.
