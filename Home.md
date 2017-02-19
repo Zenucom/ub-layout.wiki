@@ -20,14 +20,14 @@ One of the main motivations for ub_layout.js was to make scrollable tables. Abse
 
 To make a scrollable table use the thead, tbody, and tfoot sections.
 
-`<table scrollable>
-  `<caption>...</caption>`
-  `<thead><tr><th>TITLE</th></tr></thead>`
-  `<tbody><tr><td>DATA</td></tr>`
-    `... lots more rows`
-    `</tbody>`
-  `<tfoot><tr><th>FOOTER/TOTAL ETC</th></tr></tfoot>`
-  `</table>``
+<table scrollable>
+  <caption>...</caption>
+  <thead><tr><th>TITLE</th></tr></thead>
+  <tbody><tr><td>DATA</td></tr>
+    ... lots more rows
+    </tbody>
+  <tfoot><tr><th>FOOTER/TOTAL ETC</th></tr></tfoot>
+  </table>
 
 Note that unlike the standard ub_layout.js does not require tfoot before tbody.
 
