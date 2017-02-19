@@ -21,6 +21,7 @@ One of the main motivations for ub_layout.js was to make scrollable tables. Abse
 To make a scrollable table use the thead, tbody, and tfoot sections.
 
 `<table scrollable>
+  <caption>...</caption>
   <thead><tr><th>TITLE</th></tr></thead>
   <tbody><tr><td>DATA</td></tr>
     ... lots more rows
@@ -29,6 +30,13 @@ To make a scrollable table use the thead, tbody, and tfoot sections.
   </table>`
 
 Note that unlike the standard ub_layout.js does not require tfoot before tbody.
+
+## OTHER FUNCTIONS
+1. Node sorting (typically, not not necessarily table rows).
+2. Table row searching
+3. Summing table rows and columns
+4. Reverse order tables
+5. Print tables correctly
 
 ## EXAMPLES
 A simple test to show ub_layout.js at work:
